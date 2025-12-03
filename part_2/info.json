@@ -1,0 +1,7 @@
+{
+    "total_shapes": 10000000,
+    "shapes_per_chunk": 100000,
+    "total_chunks": 100,
+    "id_start": 10000001,
+    "id_end": 20000000
+}
